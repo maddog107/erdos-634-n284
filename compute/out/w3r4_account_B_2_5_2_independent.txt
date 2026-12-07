@@ -1,0 +1,15 @@
+instance B_2_5_2: tile (10, 21, 25), T (250, 250, 284), D 6
+accepted lines used: 391 (nogood 80, direct 311); not used: {}
+distinct certified nogood sets: 80 (sizes {15: 17, 17: 1, 18: 1, 12: 5, 19: 2, 8: 7, 7: 7, 6: 6, 9: 3, 10: 3, 11: 5, 5: 2, 3: 10, 4: 4, 2: 7})
+configurations: 10582 (canonical under the mirror: 5291)
+by (a-count, h, option): [((0, 5, 'RE'), 6), ((0, 5, 'RW'), 16), ((0, 6, 'A0'), 6), ((0, 6, 'A1'), 1), ((0, 6, 'B0a'), 6), ((0, 6, 'B0g'), 6), ((0, 6, 'B1a'), 1), ((0, 6, 'B1g'), 1), ((0, 6, 'C0'), 6), ((0, 6, 'C1'), 5), ((0, 7, 'free'), 1), ((5, 5, 'RE'), 1540), ((5, 5, 'RW'), 2226), ((5, 6, 'A0'), 210), ((5, 6, 'A1'), 140), ((5, 6, 'B0a'), 210), ((5, 6, 'B0g'), 210), ((5, 6, 'B1a'), 140), ((5, 6, 'B1g'), 140), ((5, 6, 'C0'), 210), ((5, 6, 'C1'), 210)]
+  canonical refuted: direct: 311
+  canonical refuted: nogood: 4980
+  compared with a case file on disk: 527
+  refuted: direct: 311
+  refuted: direct (mirror): 311
+  refuted: nogood: 9766
+  refuted: nogood (mirror): 194
+inconsistent (vacuous or self-contradictory) cases: 0 []
+case files on disk that differ from this construction: 0 []
+configurations NOT refuted: 0

@@ -1,0 +1,301 @@
+N	verdict	basis
+1	classical	classical: N = 1^2
+2	classical	classical: N = 1^2+1^2
+3	classical	classical: N = 3*1^2
+4	classical	classical: N = 2^2
+5	classical	classical: N = 1^2+2^2
+6	classical	classical: N = 6*1^2
+7	not a tile count	2 candidate instances, all certified (no tiling)
+8	classical	classical: N = 2^2+2^2
+9	classical	classical: N = 3^2
+10	classical	classical: N = 1^2+3^2
+11	not a tile count	2 candidate instances, all certified (no tiling)
+12	classical	classical: N = 3*2^2
+13	classical	classical: N = 2^2+3^2
+14	not a tile count	1 candidate instance, all certified (no tiling)
+15	not a tile count	3 candidate instances, all certified (no tiling)
+16	classical	classical: N = 4^2
+17	classical	classical: N = 1^2+4^2
+18	classical	classical: N = 3^2+3^2
+19	not a tile count	1 candidate instance, all certified (no tiling)
+20	classical	classical: N = 2^2+4^2
+21	not a tile count	4 candidate instances, all certified (no tiling)
+22	not a tile count	no candidate instance (under A1-A4)
+23	not a tile count	3 candidate instances, all certified (no tiling)
+24	classical	classical: N = 6*2^2
+25	classical	classical: N = 5^2
+26	classical	classical: N = 1^2+5^2
+27	classical	classical: N = 3*3^2
+28	tile count	tiling file compute/out/a9_tilings/a9_N28_tile2-3-4_T12-16-14.json
+29	classical	classical: N = 2^2+5^2
+30	not a tile count	1 candidate instance, all certified (no tiling)
+31	not a tile count	2 candidate instances, all certified (no tiling)
+32	classical	classical: N = 4^2+4^2
+33	not a tile count	3 candidate instances, all certified (no tiling)
+34	classical	classical: N = 3^2+5^2
+35	not a tile count	2 candidate instances, all certified (no tiling)
+36	classical	classical: N = 6^2
+37	classical	classical: N = 1^2+6^2
+38	not a tile count	no candidate instance (under A1-A4)
+39	not a tile count	3 candidate instances, all certified (no tiling)
+40	classical	classical: N = 2^2+6^2
+41	classical	classical: N = 4^2+5^2
+42	not a tile count	no candidate instance (under A1-A4)
+43	not a tile count	1 candidate instance, all certified (no tiling)
+44	tile count	tiling file compute/out/a9_tilings/a9_N44_tile2-3-4_T16-16-22.json
+45	classical	classical: N = 3^2+6^2
+46	not a tile count	2 candidate instances, all certified (no tiling)
+47	not a tile count	3 candidate instances, all certified (no tiling)
+48	classical	classical: N = 3*4^2
+49	classical	classical: N = 7^2
+50	classical	classical: N = 1^2+7^2
+51	not a tile count	2 candidate instances, all certified (no tiling)
+52	classical	classical: N = 4^2+6^2
+53	classical	classical: N = 2^2+7^2
+54	classical	classical: N = 6*3^2
+55	not a tile count	3 candidate instances, all certified (no tiling)
+56	not a tile count	4 candidate instances, all certified (no tiling)
+57	not a tile count	2 candidate instances, all certified (no tiling)
+58	classical	classical: N = 3^2+7^2
+59	not a tile count	2 candidate instances, all certified (no tiling)
+60	not a tile count	4 candidate instances, all certified (no tiling)
+61	classical	classical: N = 5^2+6^2
+62	not a tile count	1 candidate instance, all certified (no tiling)
+63	tile count	tiling file compute/out/a9_tilings/a9_N63_tile2-3-4_T18-24-21.json
+64	classical	classical: N = 8^2
+65	classical	classical: N = 1^2+8^2
+66	not a tile count	1 candidate instance, all certified (no tiling)
+67	not a tile count	1 candidate instance, all certified (no tiling)
+68	classical	classical: N = 2^2+8^2
+69	not a tile count	2 candidate instances, all certified (no tiling)
+70	not a tile count	1 candidate instance, all certified (no tiling)
+71	not a tile count	4 candidate instances, all certified (no tiling)
+72	classical	classical: N = 6^2+6^2
+73	classical	classical: N = 3^2+8^2
+74	classical	classical: N = 5^2+7^2
+75	classical	classical: N = 3*5^2
+76	not a tile count	2 candidate instances, all certified (no tiling)
+77	tile count	tiling file compute/out/a9_tilings/a9_N77_tile2-3-4_T33-16-28.json
+78	not a tile count	no candidate instance (under A1-A4)
+79	not a tile count	2 candidate instances, all certified (no tiling)
+80	classical	classical: N = 4^2+8^2
+81	classical	classical: N = 9^2
+82	classical	classical: N = 1^2+9^2
+83	not a tile count	2 candidate instances, all certified (no tiling)
+84	tile count	tiling file compute/out/a9_tilings/a9_N84_tile2-3-4_T24-24-42.json
+85	classical	classical: N = 2^2+9^2
+86	not a tile count	no candidate instance (under A1-A4)
+87	not a tile count	2 candidate instances, all certified (no tiling)
+88	tile count	tiling file compute/out/a9_tiling_N88_3-5-7_in_21-55-56.json
+89	classical	classical: N = 5^2+8^2
+90	classical	classical: N = 3^2+9^2
+91	not a tile count	2 candidate instances, all certified (no tiling)
+92	not a tile count	4 candidate instances, all certified (no tiling)
+93	not a tile count	2 candidate instances, all certified (no tiling)
+94	not a tile count	1 candidate instance, all certified (no tiling)
+95	not a tile count	2 candidate instances, all certified (no tiling)
+96	classical	classical: N = 6*4^2
+97	classical	classical: N = 4^2+9^2
+98	classical	classical: N = 7^2+7^2
+99	tile count	tiling file compute/out/a9_tilings/a9_N99_tile2-3-4_T24-24-33.json
+100	classical	classical: N = 10^2
+101	classical	classical: N = 1^2+10^2
+102	not a tile count	no candidate instance (under A1-A4)
+103	not a tile count	2 candidate instances, all certified (no tiling)
+104	classical	classical: N = 2^2+10^2
+105	not a tile count	8 candidate instances, all certified (no tiling)
+106	classical	classical: N = 5^2+9^2
+107	not a tile count	2 candidate instances, all certified (no tiling)
+108	classical	classical: N = 3*6^2
+109	classical	classical: N = 3^2+10^2
+110	not a tile count	no candidate instance (under A1-A4)
+111	not a tile count	3 candidate instances, all certified (no tiling)
+112	tile count	tiling file compute/out/a9_tilings/a9_N112_tile2-3-4_T24-32-28.json
+113	classical	classical: N = 7^2+8^2
+114	not a tile count	no candidate instance (under A1-A4)
+115	not a tile count	2 candidate instances, all certified (no tiling)
+116	classical	classical: N = 4^2+10^2
+117	classical	classical: N = 6^2+9^2
+118	not a tile count	no candidate instance (under A1-A4)
+119	not a tile count	4 candidate instances, all certified (no tiling)
+120	not a tile count	6 candidate instances, all certified (no tiling)
+121	classical	classical: N = 11^2
+122	classical	classical: N = 1^2+11^2
+123	not a tile count	2 candidate instances, all certified (no tiling)
+124	not a tile count	3 candidate instances, all certified (no tiling)
+125	classical	classical: N = 2^2+11^2
+126	tile count	tiling file compute/out/a9_tilings/a9_N126_tile6-5-9_T45-81-84.json
+127	not a tile count	2 candidate instances, all certified (no tiling)
+128	classical	classical: N = 8^2+8^2
+129	not a tile count	2 candidate instances, all certified (no tiling)
+130	classical	classical: N = 3^2+11^2
+131	not a tile count	2 candidate instances, all certified (no tiling)
+132	not a tile count	5 candidate instances, all certified (no tiling)
+133	not a tile count	2 candidate instances, all certified (no tiling)
+134	not a tile count	no candidate instance (under A1-A4)
+135	not a tile count	6 candidate instances, all certified (no tiling)
+136	classical	classical: N = 6^2+10^2
+137	classical	classical: N = 4^2+11^2
+138	not a tile count	1 candidate instance, all certified (no tiling)
+139	not a tile count	1 candidate instance, all certified (no tiling)
+140	not a tile count	3 candidate instances, all certified (no tiling)
+141	not a tile count	2 candidate instances, all certified (no tiling)
+142	not a tile count	1 candidate instance, all certified (no tiling)
+143	tile count	tiling file compute/out/a9_tilings/a9_N143_tile3-5-7_T55-49-39.json
+144	classical	classical: N = 12^2
+145	classical	classical: N = 1^2+12^2
+146	classical	classical: N = 5^2+11^2
+147	classical	classical: N = 3*7^2
+148	classical	classical: N = 2^2+12^2
+149	classical	classical: N = 7^2+10^2
+150	classical	classical: N = 6*5^2
+151	not a tile count	2 candidate instances, all certified (no tiling)
+152	not a tile count	2 candidate instances, all certified (no tiling)
+153	classical	classical: N = 3^2+12^2
+154	not a tile count	2 candidate instances, all certified (no tiling)
+155	not a tile count	2 candidate instances, all certified (no tiling)
+156	not a tile count	5 candidate instances, all certified (no tiling)
+157	classical	classical: N = 6^2+11^2
+158	not a tile count	1 candidate instance, all certified (no tiling)
+159	not a tile count	2 candidate instances, all certified (no tiling)
+160	classical	classical: N = 4^2+12^2
+161	not a tile count	5 candidate instances, all certified (no tiling)
+162	classical	classical: N = 9^2+9^2
+163	not a tile count	1 candidate instance, all certified (no tiling)
+164	classical	classical: N = 8^2+10^2
+165	not a tile count	4 candidate instances, all certified (no tiling)
+166	not a tile count	no candidate instance (under A1-A4)
+167	not a tile count	3 candidate instances, all certified (no tiling)
+168	not a tile count	5 candidate instances, all certified (no tiling)
+169	classical	classical: N = 13^2
+170	classical	classical: N = 1^2+13^2
+171	not a tile count	4 candidate instances, all certified (no tiling)
+172	not a tile count	2 candidate instances, all certified (no tiling)
+173	classical	classical: N = 2^2+13^2
+174	not a tile count	no candidate instance (under A1-A4)
+175	tile count	tiling file compute/out/a9_tilings/a9_N175_tile2-3-4_T30-40-35.json
+176	tile count	tiling file compute/out/a9_tilings/a9_N176_tile2-3-4_T32-32-44.json
+177	not a tile count	2 candidate instances, all certified (no tiling)
+178	classical	classical: N = 3^2+13^2
+179	not a tile count	2 candidate instances, all certified (no tiling)
+180	classical	classical: N = 6^2+12^2
+181	classical	classical: N = 9^2+10^2
+182	not a tile count	no candidate instance (under A1-A4)
+183	not a tile count	3 candidate instances, all certified (no tiling)
+184	not a tile count	4 candidate instances, all certified (no tiling)
+185	classical	classical: N = 4^2+13^2
+186	not a tile count	no candidate instance (under A1-A4)
+187	not a tile count	2 candidate instances, all certified (no tiling)
+188	not a tile count	4 candidate instances, all certified (no tiling)
+189	tile count	tiling file compute/out/a9_tilings/a9_N189_tile2-3-4_T36-36-63.json
+190	not a tile count	no candidate instance (under A1-A4)
+191	not a tile count	3 candidate instances, all certified (no tiling)
+192	classical	classical: N = 3*8^2
+193	classical	classical: N = 7^2+12^2
+194	classical	classical: N = 5^2+13^2
+195	not a tile count	4 candidate instances, all certified (no tiling)
+196	classical	classical: N = 14^2
+197	classical	classical: N = 1^2+14^2
+198	not a tile count	4 candidate instances, all certified (no tiling)
+199	not a tile count	2 candidate instances, all certified (no tiling)
+200	classical	classical: N = 2^2+14^2
+201	not a tile count	2 candidate instances, all certified (no tiling)
+202	classical	classical: N = 9^2+11^2
+203	not a tile count	2 candidate instances, all certified (no tiling)
+204	not a tile count	4 candidate instances, all certified (no tiling)
+205	classical	classical: N = 3^2+14^2
+206	not a tile count	1 candidate instance, all certified (no tiling)
+207	tile count	tiling file compute/out/c1_witness/c1_tiling_207_6_5_9_on_81_81_138.json
+208	classical	classical: N = 8^2+12^2
+209	not a tile count	2 candidate instances, all certified (no tiling)
+210	not a tile count	1 candidate instance, all certified (no tiling)
+211	not a tile count	1 candidate instance, all certified (no tiling)
+212	classical	classical: N = 4^2+14^2
+213	not a tile count	2 candidate instances, all certified (no tiling)
+214	not a tile count	no candidate instance (under A1-A4)
+215	not a tile count	2 candidate instances, all certified (no tiling)
+216	classical	classical: N = 6*6^2
+217	not a tile count	4 candidate instances, all certified (no tiling)
+218	classical	classical: N = 7^2+13^2
+219	not a tile count	3 candidate instances, all certified (no tiling)
+220	not a tile count	4 candidate instances, all certified (no tiling)
+221	classical	classical: N = 5^2+14^2
+222	not a tile count	no candidate instance (under A1-A4)
+223	not a tile count	2 candidate instances, all certified (no tiling)
+224	tile count	tiling file compute/out/w2a2_tilings/w2a2_fourpatch_W_m2_k3_j4_t2_u1_N224.json
+225	classical	classical: N = 15^2
+226	classical	classical: N = 1^2+15^2
+227	not a tile count	2 candidate instances, all certified (no tiling)
+228	not a tile count	4 candidate instances, all certified (no tiling)
+229	classical	classical: N = 2^2+15^2
+230	not a tile count	no candidate instance (under A1-A4)
+231	not a tile count	5 candidate instances, all certified (no tiling)
+232	classical	classical: N = 6^2+14^2
+233	classical	classical: N = 8^2+13^2
+234	classical	classical: N = 3^2+15^2
+235	not a tile count	2 candidate instances, all certified (no tiling)
+236	not a tile count	3 candidate instances, all certified (no tiling)
+237	not a tile count	2 candidate instances, all certified (no tiling)
+238	not a tile count	2 candidate instances, all certified (no tiling)
+239	not a tile count	3 candidate instances, all certified (no tiling)
+240	tile count	tiling file compute/out/c1_witness/c1_tiling_240_3_5_7_on_60_60_60.json
+241	classical	classical: N = 4^2+15^2
+242	classical	classical: N = 11^2+11^2
+243	classical	classical: N = 3*9^2
+244	classical	classical: N = 10^2+12^2
+245	classical	classical: N = 7^2+14^2
+246	not a tile count	no candidate instance (under A1-A4)
+247	not a tile count	2 candidate instances, all certified (no tiling)
+248	not a tile count	3 candidate instances, all certified (no tiling)
+249	not a tile count	2 candidate instances, all certified (no tiling)
+250	classical	classical: N = 5^2+15^2
+251	not a tile count	2 candidate instances, all certified (no tiling)
+252	tile count	tiling file compute/out/w2c3_tilings/w2c3_N252_tile2-3-4_T36-42-48.json
+253	not a tile count	2 candidate instances, all certified (no tiling)
+254	not a tile count	1 candidate instance, all certified (no tiling)
+255	not a tile count	4 candidate instances, all certified (no tiling)
+256	classical	classical: N = 16^2
+257	classical	classical: N = 1^2+16^2
+258	not a tile count	no candidate instance (under A1-A4)
+259	not a tile count	2 candidate instances, all certified (no tiling)
+260	classical	classical: N = 2^2+16^2
+261	classical	classical: N = 6^2+15^2
+262	not a tile count	no candidate instance (under A1-A4)
+263	not a tile count	3 candidate instances, all certified (no tiling)
+264	tile count	tiling file compute/out/a9_tilings/a9_N264_tile3-5-7_T49-77-72.json
+265	classical	classical: N = 3^2+16^2
+266	not a tile count	no candidate instance (under A1-A4)
+267	not a tile count	2 candidate instances, all certified (no tiling)
+268	not a tile count	2 candidate instances, all certified (no tiling)
+269	classical	classical: N = 10^2+13^2
+270	not a tile count	7 candidate instances, all certified (no tiling)
+271	not a tile count	2 candidate instances, all certified (no tiling)
+272	classical	classical: N = 4^2+16^2
+273	not a tile count	4 candidate instances, all certified (no tiling)
+274	classical	classical: N = 7^2+15^2
+275	tile count	tiling file compute/out/w2a2_tilings/w2a2_fourpatch_B_m1_k2_j5_t2_u1_N275.json
+276	not a tile count	4 candidate instances, all certified (no tiling)
+277	classical	classical: N = 9^2+14^2
+278	not a tile count	no candidate instance (under A1-A4)
+279	not a tile count	5 candidate instances, all certified (no tiling)
+280	tile count	tiling file compute/out/w3e4_tilings/w3e4_N280_tile6-5-9_T140-90-90.json
+281	classical	classical: N = 5^2+16^2
+282	not a tile count	1 candidate instance, all certified (no tiling)
+283	not a tile count	1 candidate instance, all certified (no tiling)
+284	not a tile count	5 candidate instances: 4 certified (no tiling); Tbeta (10,21,25) on (250,250,284) has no tiling by the thin-range case split and its certificates (docs/findings/F-520, F-521)
+285	not a tile count	5 candidate instances, all certified (no tiling)
+286	not a tile count	no candidate instance (under A1-A4)
+287	not a tile count	4 candidate instances, all certified (no tiling)
+288	classical	classical: N = 12^2+12^2
+289	classical	classical: N = 17^2
+290	classical	classical: N = 1^2+17^2
+291	not a tile count	4 candidate instances: 3 certified (no tiling), 1 excluded by F-301 (2jm >= k)
+292	classical	classical: N = 6^2+16^2
+293	classical	classical: N = 2^2+17^2
+294	classical	classical: N = 6*7^2
+295	not a tile count	2 candidate instances, all certified (no tiling)
+296	classical	classical: N = 10^2+14^2
+297	tile count	tiling file compute/out/w3e3_tiling_iso_N297_T63-63-99.json
+298	classical	classical: N = 3^2+17^2
+299	not a tile count	5 candidate instances, all certified (no tiling)
+300	classical	classical: N = 3*10^2

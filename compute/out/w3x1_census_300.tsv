@@ -1,0 +1,301 @@
+N	verdict	instances in the list	with tiling	certified	confirmed twice, no certificate	undecided	G2a instances excluded by the refereed theorem (not searched)	theta instances allowed by the coloring equation, outside Bonfioli's form, excluded because a side of T is not a sum of tile sides	excluded by F-301 (no certificate)	excluded by chi of F-160 (no certificate)	excluded by kappa1 of F-161 (no certificate)	detail
+1	classical											1^2
+2	classical											1^2+1^2
+3	classical											3*1^2
+4	classical											2^2
+5	classical											1^2+2^2
+6	classical											6*1^2
+7	not a tile count	2	0	2	0	0	22	1	0	0	0	W (2,3,4) on (7,6,8): CERTIFIED; theta (12,7,16) on (28,28,21): CERTIFIED
+8	classical											2^2+2^2
+9	classical											3^2
+10	classical											1^2+3^2
+11	not a tile count	2	0	2	0	0	16	2	0	0	0	Tbeta (2,3,4) on (8,8,11): CERTIFIED; theta (30,11,36) on (66,66,55): CERTIFIED
+12	classical											3*2^2
+13	classical											2^2+3^2
+14	not a tile count	1	0	1	0	0	10	3	0	0	0	W (6,5,9) on (28,15,27): CERTIFIED
+15	not a tile count	3	0	3	0	0	21	1	0	0	0	E120 (3,5,7) on (15,15,15): CERTIFIED; theta (4,15,16) on (60,60,15): CERTIFIED; theta (56,15,64) on (120,120,105): CERTIFIED
+16	classical											4^2
+17	classical											1^2+4^2
+18	classical											3^2+3^2
+19	not a tile count	1	0	1	0	0	9	3	0	0	0	theta (90,19,100) on (190,190,171): CERTIFIED
+20	classical											2^2+4^2
+21	not a tile count	4	0	4	0	0	16	2	0	0	0	F1 (5,16,19) on (20,76,84): CERTIFIED; alpha (2,3,4) on (12,12,21): CERTIFIED; theta (10,21,25) on (105,105,42): CERTIFIED; theta (110,21,121) on (231,231,210): CERTIFIED
+22	not a tile count	0	0	0	0	0	6	4	0	0	0	
+23	not a tile count	3	0	3	0	0	9	3	0	0	0	Tbeta (6,5,9) on (27,27,46): CERTIFIED; W (12,7,16) on (69,28,64): CERTIFIED; theta (132,23,144) on (276,276,253): CERTIFIED
+24	classical											6*2^2
+25	classical											5^2
+26	classical											1^2+5^2
+27	classical											3*3^2
+28	tile count	2	1	1	0	0	22	4	0	0	0	W (2,3,4) on (14,12,16): TILING; theta (12,7,16) on (56,56,42): CERTIFIED
+29	classical											2^2+5^2
+30	not a tile count	1	0	1	0	0	12	5	0	0	0	F1 (7,8,13) on (28,52,60): CERTIFIED
+31	not a tile count	2	0	2	0	0	8	4	0	0	0	W (4,15,16) on (31,60,64): CERTIFIED; theta (240,31,256) on (496,496,465): CERTIFIED
+32	classical											4^2+4^2
+33	not a tile count	3	0	3	0	0	12	3	0	0	0	ISO120 (5,3,7) on (21,21,33): CERTIFIED; theta (272,33,289) on (561,561,528): CERTIFIED; theta (28,33,49) on (231,231,132): CERTIFIED
+34	classical											3^2+5^2
+35	not a tile count	2	0	2	0	0	12	3	0	0	0	theta (306,35,324) on (630,630,595): CERTIFIED; theta (6,35,36) on (210,210,35): CERTIFIED
+36	classical											6^2
+37	classical											1^2+6^2
+38	not a tile count	0	0	0	0	0	6	6	0	0	0	
+39	not a tile count	3	0	3	0	0	12	4	0	0	0	Tbeta (12,7,16) on (64,64,117): CERTIFIED; theta (380,39,400) on (780,780,741): CERTIFIED; theta (40,39,64) on (312,312,195): CERTIFIED
+40	classical											2^2+6^2
+41	classical											4^2+5^2
+42	not a tile count	0	0	0	0	0	9	6	0	0	0	
+43	not a tile count	1	0	1	0	0	6	5	0	0	0	theta (462,43,484) on (946,946,903): CERTIFIED
+44	tile count	2	1	1	0	0	16	5	0	0	0	Tbeta (2,3,4) on (16,16,22): TILING; theta (30,11,36) on (132,132,110): CERTIFIED
+45	classical											3^2+6^2
+46	not a tile count	2	0	2	0	0	6	6	0	0	0	ISO120 (7,8,13) on (52,52,92): CERTIFIED; W (10,21,25) on (92,105,125): CERTIFIED
+47	not a tile count	3	0	3	0	0	6	5	0	0	0	Tbeta (4,15,16) on (64,64,47): CERTIFIED; W (30,11,36) on (235,66,216): CERTIFIED; theta (552,47,576) on (1128,1128,1081): CERTIFIED
+48	classical											3*4^2
+49	classical											7^2
+50	classical											1^2+7^2
+51	not a tile count	2	0	2	0	0	9	5	0	0	0	theta (650,51,676) on (1326,1326,1275): CERTIFIED; theta (70,51,100) on (510,510,357): CERTIFIED
+52	classical											4^2+6^2
+53	classical											2^2+7^2
+54	classical											6*3^2
+55	not a tile count	3	0	3	0	0	10	5	0	0	0	F1 (39,16,49) on (156,196,220): CERTIFIED; theta (24,55,64) on (440,440,165): CERTIFIED; theta (756,55,784) on (1540,1540,1485): CERTIFIED
+56	not a tile count	4	0	4	0	0	10	5	0	0	0	E120 (7,8,13) on (56,56,56): CERTIFIED; W (6,5,9) on (56,30,54): CERTIFIED; theta (195,56,225) on (840,840,728): CERTIFIED; theta (45,56,81) on (504,504,280): CERTIFIED
+57	not a tile count	2	0	2	0	0	9	5	0	0	0	theta (812,57,841) on (1653,1653,1596): CERTIFIED; theta (88,57,121) on (627,627,456): CERTIFIED
+58	classical											3^2+7^2
+59	not a tile count	2	0	2	0	0	6	6	0	0	0	Tbeta (20,9,25) on (125,125,236): CERTIFIED; theta (870,59,900) on (1770,1770,1711): CERTIFIED
+60	not a tile count	4	0	4	0	0	20	5	0	0	0	E120 (3,5,7) on (30,30,30): CERTIFIED; G2a (49,15,56) on (210,210,240): CERTIFIED; theta (4,15,16) on (120,120,30): CERTIFIED; theta (56,15,64) on (240,240,210): CERTIFIED
+61	classical											5^2+6^2
+62	not a tile count	1	0	1	0	0	4	7	0	0	0	W (42,13,49) on (372,91,343): CERTIFIED
+63	tile count	5	1	4	0	0	21	4	0	0	0	G2a (9,7,12) on (63,63,84): CERTIFIED; W (2,3,4) on (21,18,24): TILING; theta (12,7,16) on (84,84,63): CERTIFIED; theta (8,63,64) on (504,504,63): CERTIFIED; theta (992,63,1024) on (2016,2016,1953): CERTIFIED
+64	classical											8^2
+65	classical											1^2+8^2
+66	not a tile count	1	0	1	0	0	6	8	0	0	0	Tbeta (15,16,25) on (125,125,198): CERTIFIED
+67	not a tile count	1	0	1	0	0	6	7	0	0	0	theta (1122,67,1156) on (2278,2278,2211): CERTIFIED
+68	classical											2^2+8^2
+69	not a tile count	2	0	2	0	0	9	6	0	0	0	theta (1190,69,1225) on (2415,2415,2346): CERTIFIED; theta (130,69,169) on (897,897,690): CERTIFIED
+70	not a tile count	1	0	1	0	0	6	8	0	0	0	alpha (6,5,9) on (45,45,70): CERTIFIED
+71	not a tile count	4	0	4	0	0	6	7	0	0	0	ISO120 (39,16,49) on (196,196,284): CERTIFIED; Tbeta (10,21,25) on (125,125,142): CERTIFIED; W (6,35,36) on (71,210,216): CERTIFIED; theta (1260,71,1296) on (2556,2556,2485): CERTIFIED
+72	classical											6^2+6^2
+73	classical											3^2+8^2
+74	classical											5^2+7^2
+75	classical											3*5^2
+76	not a tile count	2	0	2	0	0	8	7	0	0	0	G2a (81,19,90) on (342,342,380): CERTIFIED; theta (90,19,100) on (380,380,342): CERTIFIED
+77	tile count	3	1	2	0	0	12	6	0	0	0	P (2,3,4) on (28,16,33): TILING; theta (1482,77,1521) on (3003,3003,2926): CERTIFIED; theta (18,77,81) on (693,693,154): CERTIFIED
+78	not a tile count	0	0	0	0	0	6	8	0	0	0	
+79	not a tile count	2	0	2	0	0	7	7	0	0	0	W (56,15,64) on (553,120,512): CERTIFIED; theta (1560,79,1600) on (3160,3160,3081): CERTIFIED
+80	classical											4^2+8^2
+81	classical											9^2
+82	classical											1^2+9^2
+83	not a tile count	2	0	2	0	0	5	8	0	0	0	Tbeta (30,11,36) on (216,216,415): CERTIFIED; theta (1722,83,1764) on (3486,3486,3403): CERTIFIED
+84	tile count	5	1	4	0	0	15	7	0	0	0	F1 (5,16,19) on (40,152,168): CERTIFIED; G2a (100,21,110) on (420,420,462): CERTIFIED; alpha (2,3,4) on (24,24,42): TILING; theta (10,21,25) on (210,210,84): CERTIFIED; theta (110,21,121) on (462,462,420): CERTIFIED
+85	classical											2^2+9^2
+86	not a tile count	0	0	0	0	0	4	9	0	0	0	
+87	not a tile count	2	0	2	0	0	6	7	0	0	0	theta (1892,87,1936) on (3828,3828,3741): CERTIFIED; theta (208,87,256) on (1392,1392,1131): CERTIFIED
+88	tile count	3	1	2	0	0	6	7	0	0	0	F4 (3,5,7) on (21,55,56): TILING; theta (117,88,169) on (1144,1144,792): CERTIFIED; theta (483,88,529) on (2024,2024,1848): CERTIFIED
+89	classical											5^2+8^2
+90	classical											3^2+9^2
+91	not a tile count	2	0	2	0	0	8	7	0	0	0	theta (2070,91,2116) on (4186,4186,4095): CERTIFIED; theta (30,91,100) on (910,910,273): CERTIFIED
+92	not a tile count	4	0	4	0	0	8	8	0	0	0	G2a (121,23,132) on (506,506,552): CERTIFIED; Tbeta (6,5,9) on (54,54,92): CERTIFIED; W (12,7,16) on (138,56,128): CERTIFIED; theta (132,23,144) on (552,552,506): CERTIFIED
+93	not a tile count	2	0	2	0	0	6	7	0	0	0	theta (2162,93,2209) on (4371,4371,4278): CERTIFIED; theta (238,93,289) on (1581,1581,1302): CERTIFIED
+94	not a tile count	1	0	1	0	0	4	9	0	0	0	W (14,45,49) on (188,315,343): CERTIFIED
+95	not a tile count	2	0	2	0	0	8	7	0	0	0	theta (2256,95,2304) on (4560,4560,4465): CERTIFIED; theta (84,95,144) on (1140,1140,665): CERTIFIED
+96	classical											6*4^2
+97	classical											4^2+9^2
+98	classical											7^2+7^2
+99	tile count	5	1	4	0	0	15	6	0	0	0	G2a (25,11,30) on (165,165,198): CERTIFIED; Tbeta (2,3,4) on (24,24,33): TILING; theta (10,99,100) on (990,990,99): CERTIFIED; theta (2450,99,2500) on (4950,4950,4851): CERTIFIED; theta (30,11,36) on (198,198,165): CERTIFIED
+100	classical											10^2
+101	classical											1^2+10^2
+102	not a tile count	0	0	0	0	0	6	10	0	0	0	
+103	not a tile count	2	0	2	0	0	5	9	0	0	0	W (40,39,64) on (515,312,512): CERTIFIED; theta (2652,103,2704) on (5356,5356,5253): CERTIFIED
+104	classical											2^2+10^2
+105	not a tile count	8	0	8	0	0	11	6	0	0	0	E60 (5,21,19) on (105,105,105): CERTIFIED; E60 (7,15,13) on (105,105,105): CERTIFIED; F1 (16,5,19) on (80,95,105): CERTIFIED; F1 (8,7,13) on (56,91,105): CERTIFIED; theta (104,105,169) on (1365,1365,840): CERTIFIED; theta (2756,105,2809) on (5565,5565,5460): CERTIFIED; theta (304,105,361) on (1995,1995,1680): CERTIFIED; theta (44,105,121) on (1155,1155,420): CERTIFIED
+106	classical											5^2+9^2
+107	not a tile count	2	0	2	0	0	5	9	0	0	0	Tbeta (6,35,36) on (216,216,107): CERTIFIED; theta (2862,107,2916) on (5778,5778,5671): CERTIFIED
+108	classical											3*6^2
+109	classical											3^2+10^2
+110	not a tile count	0	0	0	0	0	7	10	0	0	0	
+111	not a tile count	3	0	3	0	0	7	8	0	0	0	Tbeta (42,13,49) on (343,343,666): CERTIFIED; theta (3080,111,3136) on (6216,6216,6105): CERTIFIED; theta (340,111,400) on (2220,2220,1887): CERTIFIED
+112	tile count	5	1	4	0	0	21	7	0	0	0	G2a (9,7,12) on (84,84,112): CERTIFIED; W (2,3,4) on (28,24,32): TILING; theta (12,7,16) on (112,112,84): CERTIFIED; theta (33,112,121) on (1232,1232,336): CERTIFIED; theta (783,112,841) on (3248,3248,3024): CERTIFIED
+113	classical											7^2+8^2
+114	not a tile count	0	0	0	0	0	7	10	0	0	0	
+115	not a tile count	2	0	2	0	0	8	8	0	0	0	theta (126,115,196) on (1610,1610,1035): CERTIFIED; theta (3306,115,3364) on (6670,6670,6555): CERTIFIED
+116	classical											4^2+10^2
+117	classical											6^2+9^2
+118	not a tile count	0	0	0	0	0	4	10	0	0	0	
+119	not a tile count	4	0	4	0	0	8	8	0	0	0	W (24,55,64) on (357,440,512): CERTIFIED; W (90,19,100) on (1071,190,1000): CERTIFIED; theta (3540,119,3600) on (7140,7140,7021): CERTIFIED; theta (60,119,144) on (1428,1428,595): CERTIFIED
+120	not a tile count	6	0	6	0	0	12	6	0	0	0	E60 (8,15,13) on (120,120,120): CERTIFIED; F1 (7,8,13) on (56,104,120): CERTIFIED; theta (11,120,121) on (1320,1320,120): CERTIFIED; theta (221,120,289) on (2040,2040,1560): CERTIFIED; theta (899,120,961) on (3720,3720,3480): CERTIFIED; theta (91,120,169) on (1560,1560,840): CERTIFIED
+121	classical											11^2
+122	classical											1^2+11^2
+123	not a tile count	2	0	2	0	0	7	9	0	0	0	theta (3782,123,3844) on (7626,7626,7503): CERTIFIED; theta (418,123,484) on (2706,2706,2337): CERTIFIED
+124	not a tile count	3	0	3	0	0	7	10	0	0	0	G2a (225,31,240) on (930,930,992): CERTIFIED; W (4,15,16) on (62,120,128): CERTIFIED; theta (240,31,256) on (992,992,930): CERTIFIED
+125	classical											2^2+11^2
+126	tile count	5	1	4	0	0	8	9	0	0	0	G2a (169,56,195) on (1092,1092,1260): CERTIFIED; G2a (25,56,45) on (420,420,756): CERTIFIED; W (6,5,9) on (84,45,81): TILING; theta (195,56,225) on (1260,1260,1092): CERTIFIED; theta (45,56,81) on (756,756,420): CERTIFIED
+127	not a tile count	2	0	2	0	0	3	10	0	0	0	W (8,63,64) on (127,504,512): CERTIFIED; theta (4032,127,4096) on (8128,8128,8001): CERTIFIED
+128	classical											8^2+8^2
+129	not a tile count	2	0	2	0	0	3	9	0	0	0	theta (4160,129,4225) on (8385,8385,8256): CERTIFIED; theta (460,129,529) on (2967,2967,2580): CERTIFIED
+130	classical											3^2+11^2
+131	not a tile count	2	0	2	0	0	3	10	0	0	0	Tbeta (28,33,49) on (343,343,524): CERTIFIED; theta (4290,131,4356) on (8646,8646,8515): CERTIFIED
+132	not a tile count	5	0	5	0	0	10	9	0	0	0	G2a (16,33,28) on (264,264,462): CERTIFIED; G2a (256,33,272) on (1056,1056,1122): CERTIFIED; ISO120 (5,3,7) on (42,42,66): CERTIFIED; theta (272,33,289) on (1122,1122,1056): CERTIFIED; theta (28,33,49) on (462,462,264): CERTIFIED
+133	not a tile count	2	0	2	0	0	5	9	0	0	0	theta (4422,133,4489) on (8911,8911,8778): CERTIFIED; theta (78,133,169) on (1729,1729,798): CERTIFIED
+134	not a tile count	0	0	0	0	0	2	11	0	0	0	
+135	not a tile count	6	0	6	0	0	20	7	0	0	0	E120 (3,5,7) on (45,45,45): CERTIFIED; G2a (49,15,56) on (315,315,360): CERTIFIED; theta (176,135,256) on (2160,2160,1485): CERTIFIED; theta (4,15,16) on (180,180,45): CERTIFIED; theta (4556,135,4624) on (9180,9180,9045): CERTIFIED; theta (56,15,64) on (360,360,315): CERTIFIED
+136	classical											6^2+10^2
+137	classical											4^2+11^2
+138	not a tile count	1	0	1	0	0	4	11	0	0	0	Tbeta (21,40,49) on (343,343,414): CERTIFIED
+139	not a tile count	1	0	1	0	0	3	10	0	0	0	theta (4830,139,4900) on (9730,9730,9591): CERTIFIED
+140	not a tile count	3	0	3	0	0	11	9	0	0	0	G2a (289,35,306) on (1190,1190,1260): CERTIFIED; theta (306,35,324) on (1260,1260,1190): CERTIFIED; theta (6,35,36) on (420,420,70): CERTIFIED
+141	not a tile count	2	0	2	0	0	3	9	0	0	0	theta (4970,141,5041) on (10011,10011,9870): CERTIFIED; theta (550,141,625) on (3525,3525,3102): CERTIFIED
+142	not a tile count	1	0	1	0	0	2	11	0	0	0	W (110,21,121) on (1420,231,1331): CERTIFIED
+143	tile count	5	1	4	0	0	5	9	0	0	0	F2 (3,5,7) on (39,55,49): TILING; Tbeta (14,45,49) on (343,343,286): CERTIFIED; Tbeta (56,15,64) on (512,512,1001): CERTIFIED; theta (12,143,144) on (1716,1716,143): CERTIFIED; theta (5112,143,5184) on (10296,10296,10153): CERTIFIED
+144	classical											12^2
+145	classical											1^2+12^2
+146	classical											5^2+11^2
+147	classical											3*7^2
+148	classical											2^2+12^2
+149	classical											7^2+10^2
+150	classical											6*5^2
+151	not a tile count	2	0	2	0	0	3	11	0	0	0	W (70,51,100) on (1057,510,1000): CERTIFIED; theta (5700,151,5776) on (11476,11476,11325): CERTIFIED
+152	not a tile count	2	0	2	0	0	6	10	0	0	0	theta (1443,152,1521) on (5928,5928,5624): CERTIFIED; theta (357,152,441) on (3192,3192,2584): CERTIFIED
+153	classical											3^2+12^2
+154	not a tile count	2	0	2	0	0	3	12	0	0	0	F1 (45,32,67) on (360,536,616): CERTIFIED; ISO120 (8,7,13) on (91,91,154): CERTIFIED
+155	not a tile count	2	0	2	0	0	5	10	0	0	0	theta (234,155,324) on (2790,2790,2015): CERTIFIED; theta (6006,155,6084) on (12090,12090,11935): CERTIFIED
+156	not a tile count	5	0	5	0	0	10	10	0	0	0	G2a (25,39,40) on (390,390,624): CERTIFIED; G2a (361,39,380) on (1482,1482,1560): CERTIFIED; Tbeta (12,7,16) on (128,128,234): CERTIFIED; theta (380,39,400) on (1560,1560,1482): CERTIFIED; theta (40,39,64) on (624,624,390): CERTIFIED
+157	classical											6^2+11^2
+158	not a tile count	1	0	1	0	0	2	12	0	0	0	W (18,77,81) on (316,693,729): CERTIFIED
+159	not a tile count	2	0	2	0	0	3	10	0	0	0	theta (6320,159,6400) on (12720,12720,12561): CERTIFIED; theta (700,159,784) on (4452,4452,3975): CERTIFIED
+160	classical											4^2+12^2
+161	not a tile count	5	0	5	0	0	5	10	0	0	0	W (9,80,81) on (161,720,729): CERTIFIED; W (99,40,121) on (1449,440,1331): CERTIFIED; alpha (12,7,16) on (112,112,161): CERTIFIED; theta (120,161,225) on (2415,2415,1288): CERTIFIED; theta (6480,161,6561) on (13041,13041,12880): CERTIFIED
+162	classical											9^2+9^2
+163	not a tile count	1	0	1	0	0	3	11	0	0	0	theta (6642,163,6724) on (13366,13366,13203): CERTIFIED
+164	classical											8^2+10^2
+165	not a tile count	4	0	4	0	0	6	8	0	0	0	theta (26,165,169) on (2145,2145,330): CERTIFIED; theta (266,165,361) on (3135,3135,2310): CERTIFIED; theta (6806,165,6889) on (13695,13695,13530): CERTIFIED; theta (754,165,841) on (4785,4785,4290): CERTIFIED
+166	not a tile count	0	0	0	0	0	2	12	0	0	0	
+167	not a tile count	3	0	3	0	0	3	11	0	0	0	Tbeta (40,39,64) on (512,512,835): CERTIFIED; W (132,23,144) on (1837,276,1728): CERTIFIED; theta (6972,167,7056) on (14028,14028,13861): CERTIFIED
+168	not a tile count	5	0	5	0	0	9	8	0	0	0	F1 (143,25,157) on (715,785,840): CERTIFIED; theta (13,168,169) on (2184,2184,168): CERTIFIED; theta (1763,168,1849) on (7224,7224,6888): CERTIFIED; theta (187,168,289) on (2856,2856,1848): CERTIFIED; theta (437,168,529) on (3864,3864,3192): CERTIFIED
+169	classical											13^2
+170	classical											1^2+13^2
+171	not a tile count	4	0	4	0	0	8	10	0	0	0	G2a (81,19,90) on (513,513,570): CERTIFIED; theta (70,171,196) on (2394,2394,855): CERTIFIED; theta (7310,171,7396) on (14706,14706,14535): CERTIFIED; theta (90,19,100) on (570,570,513): CERTIFIED
+172	not a tile count	2	0	2	0	0	5	12	0	0	0	G2a (441,43,462) on (1806,1806,1892): CERTIFIED; theta (462,43,484) on (1892,1892,1806): CERTIFIED
+173	classical											2^2+13^2
+174	not a tile count	0	0	0	0	0	4	13	0	0	0	
+175	tile count	6	1	4	0	1	21	9	0	0	0	G2a (9,7,12) on (105,105,140): UNDECIDED; W (2,3,4) on (35,30,40): TILING; theta (12,7,16) on (140,140,105): CERTIFIED; theta (144,175,256) on (2800,2800,1575): CERTIFIED; theta (33,112,121) on (1540,1540,420): CERTIFIED; theta (7656,175,7744) on (15400,15400,15225): CERTIFIED
+176	tile count	5	1	4	0	0	15	10	0	0	0	G2a (25,11,30) on (220,220,264): CERTIFIED; Tbeta (2,3,4) on (32,32,44): TILING; theta (105,176,225) on (2640,2640,1232): CERTIFIED; theta (1935,176,2025) on (7920,7920,7568): CERTIFIED; theta (30,11,36) on (264,264,220): CERTIFIED
+177	not a tile count	2	0	2	0	0	3	11	0	0	0	theta (7832,177,7921) on (15753,15753,15576): CERTIFIED; theta (868,177,961) on (5487,5487,4956): CERTIFIED
+178	classical											3^2+13^2
+179	not a tile count	2	0	2	0	0	3	12	0	0	0	Tbeta (72,17,81) on (729,729,1432): CERTIFIED; theta (8010,179,8100) on (16110,16110,15931): CERTIFIED
+180	classical											6^2+12^2
+181	classical											9^2+10^2
+182	not a tile count	0	0	0	0	0	3	13	0	0	0	
+183	not a tile count	3	0	3	0	0	3	11	0	0	0	Tbeta (24,55,64) on (512,512,549): CERTIFIED; theta (8372,183,8464) on (16836,16836,16653): CERTIFIED; theta (928,183,1024) on (5856,5856,5307): CERTIFIED
+184	not a tile count	4	0	4	0	0	6	11	0	0	0	ISO120 (7,8,13) on (104,104,184): CERTIFIED; W (10,21,25) on (184,210,250): CERTIFIED; theta (2115,184,2209) on (8648,8648,8280): CERTIFIED; theta (525,184,625) on (4600,4600,3864): CERTIFIED
+185	classical											4^2+13^2
+186	not a tile count	0	0	0	0	0	4	13	0	0	0	
+187	not a tile count	2	0	2	0	0	5	11	0	0	0	theta (42,187,196) on (2618,2618,561): CERTIFIED; theta (8742,187,8836) on (17578,17578,17391): CERTIFIED
+188	not a tile count	4	0	4	0	0	5	12	0	0	0	G2a (529,47,552) on (2162,2162,2256): CERTIFIED; Tbeta (4,15,16) on (128,128,94): CERTIFIED; W (30,11,36) on (470,132,432): CERTIFIED; theta (552,47,576) on (2256,2256,2162): CERTIFIED
+189	tile count	7	1	6	0	0	15	9	0	0	0	F1 (5,16,19) on (60,228,252): CERTIFIED; G2a (100,21,110) on (630,630,693): CERTIFIED; alpha (2,3,4) on (36,36,63): TILING; theta (10,21,25) on (315,315,126): CERTIFIED; theta (110,21,121) on (693,693,630): CERTIFIED; theta (170,189,289) on (3213,3213,1890): CERTIFIED; theta (8930,189,9025) on (17955,17955,17766): CERTIFIED
+190	not a tile count	0	0	0	0	0	3	13	0	0	0	
+191	not a tile count	3	0	3	0	0	3	12	0	0	0	Tbeta (8,63,64) on (512,512,191): CERTIFIED; W (30,91,100) on (573,910,1000): CERTIFIED; theta (9120,191,9216) on (18336,18336,18145): CERTIFIED
+192	classical											3*8^2
+193	classical											7^2+12^2
+194	classical											5^2+13^2
+195	not a tile count	4	0	4	0	0	6	9	0	0	0	theta (1054,195,1156) on (6630,6630,6045): CERTIFIED; theta (14,195,196) on (2730,2730,195): CERTIFIED; theta (374,195,484) on (4290,4290,3315): CERTIFIED; theta (9506,195,9604) on (19110,19110,18915): CERTIFIED
+196	classical											14^2
+197	classical											1^2+14^2
+198	not a tile count	4	0	4	0	0	4	12	0	0	0	G2a (441,88,483) on (2772,2772,3036): CERTIFIED; G2a (81,88,117) on (1188,1188,1716): CERTIFIED; theta (117,88,169) on (1716,1716,1188): CERTIFIED; theta (483,88,529) on (3036,3036,2772): CERTIFIED
+199	not a tile count	2	0	2	0	0	3	13	0	0	0	W (10,99,100) on (199,990,1000): CERTIFIED; theta (9900,199,10000) on (19900,19900,19701): CERTIFIED
+200	classical											2^2+14^2
+201	not a tile count	2	0	2	0	0	3	12	0	0	0	theta (10100,201,10201) on (20301,20301,20100): CERTIFIED; theta (1120,201,1225) on (7035,7035,6432): CERTIFIED
+202	classical											9^2+11^2
+203	not a tile count	2	0	2	0	0	5	12	0	0	0	theta (10302,203,10404) on (20706,20706,20503): CERTIFIED; theta (198,203,324) on (3654,3654,2233): CERTIFIED
+204	not a tile count	4	0	4	0	0	7	12	0	0	0	G2a (49,51,70) on (714,714,1020): CERTIFIED; G2a (625,51,650) on (2550,2550,2652): CERTIFIED; theta (650,51,676) on (2652,2652,2550): CERTIFIED; theta (70,51,100) on (1020,1020,714): CERTIFIED
+205	classical											3^2+14^2
+206	not a tile count	1	0	1	0	0	2	14	0	0	0	W (66,85,121) on (1236,935,1331): CERTIFIED
+207	tile count	6	1	5	0	0	8	11	0	0	0	G2a (121,23,132) on (759,759,828): CERTIFIED; Tbeta (6,5,9) on (81,81,138): TILING; W (12,7,16) on (207,84,192): CERTIFIED; theta (10712,207,10816) on (21528,21528,21321): CERTIFIED; theta (112,207,256) on (3312,3312,1449): CERTIFIED; theta (132,23,144) on (828,828,759): CERTIFIED
+208	classical											8^2+12^2
+209	not a tile count	2	0	2	0	0	5	12	0	0	0	theta (10920,209,11025) on (21945,21945,21736): CERTIFIED; theta (60,209,225) on (3135,3135,836): CERTIFIED
+210	not a tile count	1	0	1	0	0	6	14	0	0	0	F1 (11,24,31) on (132,372,420): CERTIFIED
+211	not a tile count	1	0	1	0	0	3	13	0	0	0	theta (11130,211,11236) on (22366,22366,22155): CERTIFIED
+212	classical											4^2+14^2
+213	not a tile count	2	0	2	0	0	3	12	0	0	0	theta (11342,213,11449) on (22791,22791,22578): CERTIFIED; theta (1258,213,1369) on (7881,7881,7242): CERTIFIED
+214	not a tile count	0	0	0	0	0	2	14	0	0	0	
+215	not a tile count	2	0	2	0	0	5	12	0	0	0	theta (11556,215,11664) on (23220,23220,23005): CERTIFIED; theta (456,215,576) on (5160,5160,4085): CERTIFIED
+216	classical											6*6^2
+217	not a tile count	4	0	4	0	0	5	12	0	0	0	W (143,48,169) on (2387,624,2197): CERTIFIED; W (55,96,121) on (1085,1056,1331): CERTIFIED; theta (11772,217,11881) on (23653,23653,23436): CERTIFIED; theta (228,217,361) on (4123,4123,2604): CERTIFIED
+218	classical											7^2+13^2
+219	not a tile count	3	0	3	0	0	3	12	0	0	0	Tbeta (90,19,100) on (1000,1000,1971): CERTIFIED; theta (11990,219,12100) on (24090,24090,23871): CERTIFIED; theta (1330,219,1444) on (8322,8322,7665): CERTIFIED
+220	not a tile count	4	0	4	0	0	9	12	0	0	0	F1 (39,16,49) on (312,392,440): CERTIFIED; G2a (729,55,756) on (2970,2970,3080): CERTIFIED; theta (24,55,64) on (880,880,330): CERTIFIED; theta (756,55,784) on (3080,3080,2970): CERTIFIED
+221	classical											5^2+14^2
+222	not a tile count	0	0	0	0	0	4	14	0	0	0	
+223	not a tile count	2	0	2	0	0	1	13	0	0	0	W (182,27,196) on (2899,378,2744): CERTIFIED; theta (12432,223,12544) on (24976,24976,24753): CERTIFIED
+224	tile count	8	1	6	0	1	8	10	0	0	0	E120 (7,8,13) on (112,112,112): UNDECIDED; G2a (169,56,195) on (1456,1456,1680): CERTIFIED; G2a (25,56,45) on (560,560,1008): CERTIFIED; W (6,5,9) on (112,60,108): TILING; theta (15,224,225) on (3360,3360,224): CERTIFIED; theta (195,56,225) on (1680,1680,1456): CERTIFIED; theta (3135,224,3249) on (12768,12768,12320): CERTIFIED; theta (45,56,81) on (1008,1008,560): CERTIFIED
+225	classical											15^2
+226	classical											1^2+15^2
+227	not a tile count	2	0	2	0	0	1	14	0	0	0	Tbeta (36,65,81) on (729,729,908): CERTIFIED; theta (12882,227,12996) on (25878,25878,25651): CERTIFIED
+228	not a tile count	4	0	4	0	0	7	13	0	0	0	G2a (64,57,88) on (912,912,1254): CERTIFIED; G2a (784,57,812) on (3192,3192,3306): CERTIFIED; theta (812,57,841) on (3306,3306,3192): CERTIFIED; theta (88,57,121) on (1254,1254,912): CERTIFIED
+229	classical											2^2+15^2
+230	not a tile count	0	0	0	0	0	3	15	0	0	0	
+231	not a tile count	5	0	5	0	0	3	11	0	0	0	E120 (7,33,37) on (231,231,231): CERTIFIED; theta (13340,231,13456) on (26796,26796,26565): CERTIFIED; theta (1480,231,1600) on (9240,9240,8547): CERTIFIED; theta (260,231,400) on (4620,4620,3003): CERTIFIED; theta (80,231,256) on (3696,3696,1155): CERTIFIED
+232	classical											6^2+14^2
+233	classical											8^2+13^2
+234	classical											3^2+15^2
+235	not a tile count	2	0	2	0	0	2	13	0	0	0	theta (13806,235,13924) on (27730,27730,27495): CERTIFIED; theta (546,235,676) on (6110,6110,4935): CERTIFIED
+236	not a tile count	3	0	3	0	0	5	14	0	0	0	G2a (841,59,870) on (3422,3422,3540): CERTIFIED; Tbeta (20,9,25) on (250,250,472): CERTIFIED; theta (870,59,900) on (3540,3540,3422): CERTIFIED
+237	not a tile count	2	0	2	0	0	2	13	0	0	0	theta (14042,237,14161) on (28203,28203,27966): CERTIFIED; theta (1558,237,1681) on (9717,9717,9006): CERTIFIED
+238	not a tile count	2	0	2	0	0	3	15	0	0	0	W (130,69,169) on (2380,897,2197): CERTIFIED; W (22,117,121) on (476,1287,1331): CERTIFIED
+239	not a tile count	3	0	3	0	0	1	14	0	0	0	Tbeta (18,77,81) on (729,729,478): CERTIFIED; W (84,95,144) on (1673,1140,1728): CERTIFIED; theta (14280,239,14400) on (28680,28680,28441): CERTIFIED
+240	tile count	8	1	7	0	0	20	9	0	0	0	E120 (3,5,7) on (60,60,60): TILING; G2a (49,15,56) on (420,420,480): CERTIFIED; theta (119,240,289) on (4080,4080,1680): CERTIFIED; theta (209,240,361) on (4560,4560,2640): CERTIFIED; theta (3599,240,3721) on (14640,14640,14160): CERTIFIED; theta (391,240,529) on (5520,5520,4080): CERTIFIED; theta (4,15,16) on (240,240,60): CERTIFIED; theta (56,15,64) on (480,480,420): CERTIFIED
+241	classical											4^2+15^2
+242	classical											11^2+11^2
+243	classical											3*9^2
+244	classical											10^2+12^2
+245	classical											7^2+14^2
+246	not a tile count	0	0	0	0	0	4	15	0	0	0	
+247	not a tile count	2	0	2	0	0	1	13	0	0	0	theta (15252,247,15376) on (30628,30628,30381): CERTIFIED; theta (48,247,256) on (3952,3952,741): CERTIFIED
+248	not a tile count	3	0	3	0	0	4	13	0	0	0	W (42,13,49) on (744,182,686): CERTIFIED; theta (3843,248,3969) on (15624,15624,15128): CERTIFIED; theta (957,248,1089) on (8184,8184,7192): CERTIFIED
+249	not a tile count	2	0	2	0	0	2	13	0	0	0	theta (15500,249,15625) on (31125,31125,30876): CERTIFIED; theta (1720,249,1849) on (10707,10707,9960): CERTIFIED
+250	classical											5^2+15^2
+251	not a tile count	2	0	2	0	0	1	14	0	0	0	Tbeta (70,51,100) on (1000,1000,1757): CERTIFIED; theta (15750,251,15876) on (31626,31626,31375): CERTIFIED
+252	tile count	8	1	5	0	2	19	11	0	0	0	G2a (729,112,783) on (4536,4536,4872): CERTIFIED; G2a (9,7,12) on (126,126,168): UNDECIDED; G2a (961,63,992) on (3906,3906,4032): CERTIFIED; W (2,3,4) on (42,36,48): TILING; theta (12,7,16) on (168,168,126): UNDECIDED; theta (783,112,841) on (4872,4872,4536): CERTIFIED; theta (8,63,64) on (1008,1008,126): CERTIFIED; theta (992,63,1024) on (4032,4032,3906): CERTIFIED
+253	not a tile count	2	0	2	0	0	1	13	0	0	0	theta (102,253,289) on (4301,4301,1518): CERTIFIED; theta (16002,253,16129) on (32131,32131,31878): CERTIFIED
+254	not a tile count	1	0	1	0	0	2	15	0	0	0	W (210,29,225) on (3556,435,3375): CERTIFIED
+255	not a tile count	4	0	4	0	0	3	11	0	0	0	theta (16,255,256) on (4080,4080,255): CERTIFIED; theta (16256,255,16384) on (32640,32640,32385): CERTIFIED; theta (1804,255,1936) on (11220,11220,10455): CERTIFIED; theta (644,255,784) on (7140,7140,5865): CERTIFIED
+256	classical											16^2
+257	classical											1^2+16^2
+258	not a tile count	0	0	0	0	0	4	16	0	0	0	
+259	not a tile count	2	0	2	0	0	2	14	0	0	0	theta (16770,259,16900) on (33670,33670,33411): CERTIFIED; theta (330,259,484) on (5698,5698,3885): CERTIFIED
+260	classical											2^2+16^2
+261	classical											6^2+15^2
+262	not a tile count	0	0	0	0	0	2	16	0	0	0	
+263	not a tile count	3	0	3	0	0	1	15	0	0	0	Tbeta (110,21,121) on (1331,1331,2630): CERTIFIED; W (60,119,144) on (1315,1428,1728): CERTIFIED; theta (17292,263,17424) on (34716,34716,34453): CERTIFIED
+264	tile count	7	1	4	0	2	6	12	0	0	0	E120 (11,24,31) on (264,264,264): UNDECIDED; F3 (5,3,7) on (49,77,72): TILING; Tbeta (15,16,25) on (250,250,396): UNDECIDED; theta (1085,264,1225) on (9240,9240,8184): CERTIFIED; theta (4355,264,4489) on (17688,17688,17160): CERTIFIED; theta (475,264,625) on (6600,6600,5016): CERTIFIED; theta (85,264,289) on (4488,4488,1320): CERTIFIED
+265	classical											3^2+16^2
+266	not a tile count	0	0	0	0	0	3	16	0	0	0	
+267	not a tile count	2	0	2	0	0	2	14	0	0	0	theta (17822,267,17956) on (35778,35778,35511): CERTIFIED; theta (1978,267,2116) on (12282,12282,11481): CERTIFIED
+268	not a tile count	2	0	2	0	0	5	15	0	0	0	G2a (1089,67,1122) on (4422,4422,4556): CERTIFIED; theta (1122,67,1156) on (4556,4556,4422): CERTIFIED
+269	classical											10^2+13^2
+270	not a tile count	7	0	7	0	0	9	13	0	0	0	F1 (7,8,13) on (84,156,180): CERTIFIED; G2a (169,120,221) on (2340,2340,3060): CERTIFIED; G2a (49,120,91) on (1260,1260,2340): CERTIFIED; G2a (841,120,899) on (5220,5220,5580): CERTIFIED; theta (221,120,289) on (3060,3060,2340): CERTIFIED; theta (899,120,961) on (5580,5580,5220): CERTIFIED; theta (91,120,169) on (2340,2340,1260): CERTIFIED
+271	not a tile count	2	0	2	0	0	1	15	0	0	0	W (154,75,196) on (2981,1050,2744): CERTIFIED; theta (18360,271,18496) on (36856,36856,36585): CERTIFIED
+272	classical											4^2+16^2
+273	not a tile count	4	0	4	0	0	3	12	0	0	0	theta (18632,273,18769) on (37401,37401,37128): CERTIFIED; theta (2068,273,2209) on (12831,12831,12012): CERTIFIED; theta (368,273,529) on (6279,6279,4368): CERTIFIED; theta (68,273,289) on (4641,4641,1092): CERTIFIED
+274	classical											7^2+15^2
+275	tile count	6	1	4	0	1	15	12	0	0	0	G2a (25,11,30) on (275,275,330): UNDECIDED; Tbeta (2,3,4) on (40,40,55): TILING; theta (105,176,225) on (3300,3300,1540): CERTIFIED; theta (126,275,324) on (4950,4950,1925): CERTIFIED; theta (18906,275,19044) on (37950,37950,37675): CERTIFIED; theta (30,11,36) on (330,330,275): CERTIFIED
+276	not a tile count	4	0	4	0	0	7	14	0	0	0	G2a (100,69,130) on (1380,1380,1794): CERTIFIED; G2a (1156,69,1190) on (4692,4692,4830): CERTIFIED; theta (1190,69,1225) on (4830,4830,4692): CERTIFIED; theta (130,69,169) on (1794,1794,1380): CERTIFIED
+277	classical											9^2+14^2
+278	not a tile count	0	0	0	0	0	2	16	0	0	0	
+279	not a tile count	5	0	5	0	0	7	13	0	0	0	G2a (225,31,240) on (1395,1395,1488): CERTIFIED; W (4,15,16) on (93,180,192): CERTIFIED; theta (19460,279,19600) on (39060,39060,38781): CERTIFIED; theta (220,279,400) on (5580,5580,3069): CERTIFIED; theta (240,31,256) on (1488,1488,1395): CERTIFIED
+280	tile count	7	1	6	0	0	6	12	0	0	0	E60 (7,40,37) on (280,280,280): CERTIFIED; F1 (33,7,37) on (231,259,280): CERTIFIED; alpha (6,5,9) on (90,90,140): TILING; theta (1221,280,1369) on (10360,10360,9240): CERTIFIED; theta (171,280,361) on (5320,5320,2520): CERTIFIED; theta (4899,280,5041) on (19880,19880,19320): CERTIFIED; theta (51,280,289) on (4760,4760,840): CERTIFIED
+281	classical											5^2+16^2
+282	not a tile count	1	0	1	0	0	4	16	0	0	0	Tbeta (99,40,121) on (1331,1331,2538): CERTIFIED
+283	not a tile count	1	0	1	0	0	1	15	0	0	0	theta (20022,283,20164) on (40186,40186,39903): CERTIFIED
+284	open	5	0	4	0	1	5	15	0	0	0	G2a (1225,71,1260) on (4970,4970,5112): CERTIFIED; ISO120 (39,16,49) on (392,392,568): CERTIFIED; Tbeta (10,21,25) on (250,250,284): UNDECIDED; W (6,35,36) on (142,420,432): CERTIFIED; theta (1260,71,1296) on (5112,5112,4970): CERTIFIED
+285	not a tile count	5	0	5	0	0	3	12	0	0	0	F1 (221,64,259) on (1768,2072,2280): CERTIFIED; theta (20306,285,20449) on (40755,40755,40470): CERTIFIED; theta (2254,285,2401) on (13965,13965,13110): CERTIFIED; theta (34,285,289) on (4845,4845,570): CERTIFIED; theta (806,285,961) on (8835,8835,7410): CERTIFIED
+286	not a tile count	0	0	0	0	0	2	16	0	0	0	
+287	not a tile count	4	0	4	0	0	2	14	0	0	0	W (12,143,144) on (287,1716,1728): CERTIFIED; W (240,31,256) on (4305,496,4096): CERTIFIED; theta (20592,287,20736) on (41328,41328,41041): CERTIFIED; theta (408,287,576) on (6888,6888,4879): CERTIFIED
+288	classical											12^2+12^2
+289	classical											17^2
+290	classical											1^2+17^2
+291	not a tile count	4	0	3	0	0	2	15	1	0	0	Tbeta (30,91,100) on (1000,1000,873): EXCLUDED-F301; alpha (7,48,49) on (588,588,1164): CERTIFIED; theta (21170,291,21316) on (42486,42486,42195): CERTIFIED; theta (2350,291,2500) on (14550,14550,13677): CERTIFIED
+292	classical											6^2+16^2
+293	classical											2^2+17^2
+294	classical											6*7^2
+295	not a tile count	2	0	2	0	0	2	15	0	0	0	theta (21756,295,21904) on (43660,43660,43365): CERTIFIED; theta (864,295,1024) on (9440,9440,7965): CERTIFIED
+296	classical											10^2+14^2
+297	tile count	7	1	5	0	1	10	13	0	0	0	G2a (16,33,28) on (396,396,693): UNDECIDED; G2a (256,33,272) on (1584,1584,1683): CERTIFIED; ISO120 (5,3,7) on (63,63,99): TILING; theta (152,297,361) on (5643,5643,2376): CERTIFIED; theta (22052,297,22201) on (44253,44253,43956): CERTIFIED; theta (272,33,289) on (1683,1683,1584): CERTIFIED; theta (28,33,49) on (693,693,396): CERTIFIED
+298	classical											3^2+17^2
+299	not a tile count	5	0	5	0	0	1	15	0	0	0	F1 (155,144,259) on (1860,3108,3588): CERTIFIED; Tbeta (10,99,100) on (1000,1000,299): CERTIFIED; Tbeta (88,57,121) on (1331,1331,2392): CERTIFIED; theta (22350,299,22500) on (44850,44850,44551): CERTIFIED; theta (90,299,324) on (5382,5382,1495): CERTIFIED
+300	classical											3*10^2
